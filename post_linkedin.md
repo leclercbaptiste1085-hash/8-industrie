@@ -1,0 +1,14 @@
+La productivité est la variable dont dépendent à long terme les salaires, les taux d'intérêt et la valeur des entreprises, et elle ralentit depuis cinquante ans dans tous les pays avancés. L'historien Jean Gimpel y voyait dès 1975 la fin d'un cycle, comparable à celle de la révolution industrielle des moulins et des cathédrales qui s'était éteinte au XIVe siècle. J'ai voulu confronter sa thèse aux données.
+
+Les séries reconstituées depuis 1890 par la Banque de France montrent une seule grande vague de progrès technique. Celui-ci avançait de 4 % par an dans la zone euro entre 1950 et 1973 alors qu'il ne progresse plus que de 0,4 % par an entre 2005 et 2019, et de 0,8 % aux États-Unis. Les données décrivent donc un plafonnement où chaque gain coûte plus cher, puisqu'il faut aujourd'hui dix-huit fois plus de chercheurs qu'au début des années 1970 pour continuer à doubler la puissance des puces.
+
+Le véritable déclin concerne des capacités perdues, comme le montre le réacteur de Flamanville qui a coûté 23,7 milliards d'euros au lieu des 3,3 prévus parce que la filière avait perdu la pratique de construire. Gimpel décrivait déjà ce mécanisme pour les techniques médiévales, qui disparaissent moins parce qu'elles sont dépassées que parce que plus personne ne les pratique.
+
+L'Europe a répondu à ce plafonnement par le pari de l'économie de la connaissance, qui consistait à concevoir ici et à fabriquer ailleurs. Ce pari rappelle le sort des cités grecques après la conquête romaine, lorsqu'elles ont perdu la puissance mais sont devenues les professeurs et les médecins de Rome. Notre situation est pourtant nouvelle, car les Grecs avaient pu se replier sur le savoir parce que Rome ne savait pas le produire, alors qu'une puissance qui dispose de machines capables d'écrire et d'enseigner n'a plus besoin de professeurs étrangers. L'intelligence artificielle ferme ainsi la porte de sortie grecque au moment même où l'Europe l'avait choisie.
+
+D'où pourrait alors venir un rebond ? La recherche seule n'y suffira pas tant ses résultats dépendent de choix politiques. L'innovation naît aussi d'en bas comme au Moyen Âge, et l'IA peut servir de chien de berger lorsqu'elle transmet aux débutants le savoir des anciens, à condition de ne pas produire un savoir de façade comme Platon le redoutait déjà de l'écriture. Peut-être enfin cette délégation aux assistants est-elle l'aboutissement du cycle informatique ouvert en 1971, dont l'économiste Carlota Perez attend encore la phase de déploiement.
+
+Les sorties de plafonnement que l'histoire a connues ont toujours reposé sur l'énergie, les machines et la transmission des métiers. C'est peut-être là que Gimpel avait raison sur le fond tout en se trompant dans sa prédiction.
+
+L'analyse s'appuie sur les séries de la Banque de France et sur les données d'Eurostat interrogées par API, traitées en R avec un code entièrement reproductible.
+https://github.com/leclercbaptiste1085-hash/8-industrie

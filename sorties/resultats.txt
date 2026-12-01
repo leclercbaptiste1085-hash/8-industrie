@@ -1,0 +1,23 @@
+VA manufacturière France : 16.4 % (1995) -> 12.3 % (2008) -> 11.2 % (2025) 
+VA manufacturière Allemagne : 22.3 % (1995) -> 22.1 % (2008) -> 19.4 % (2025) 
+VA manufacturière Italie : 21.2 % (1995) -> 17.2 % (2008) -> 16.7 % (2025) 
+VA manufacturière Espagne : 17.6 % (1995) -> 13.4 % (2008) -> 11.7 % (2025) 
+VA manufacturière UE à 27 : 19.9 % (1995) -> 16.9 % (2008) -> 15.8 % (2025) 
+Emploi manufacturier France : 15.3 % (1995) -> 9.1 % (2025) ; 3631 milliers -> 2799 milliers 
+Emploi manufacturier Allemagne : 21.1 % (1995) -> 15.8 % (2025) ; 8036 milliers -> 7262 milliers 
+Emploi manufacturier UE à 27 : 19.4 % (1995) -> 13.5 % (2025) ; 34539 milliers -> 29868 milliers 
+DIRD totale France : 2.10 % du PIB (2000) -> 2.19 % (2025) 
+DIRD totale Allemagne : 2.39 % du PIB (2000) -> 3.07 % (2025) 
+DIRD totale UE à 27 : 1.81 % du PIB (2000) -> 2.26 % (2024) 
+DIRD totale Suède : 3.87 % du PIB (2001) -> 3.52 % (2025) 
+DIRD des entreprises France : 1.37 % (1995) -> 1.43 % (2024) 
+DIRD des entreprises Allemagne : 1.41 % (1995) -> 2.11 % (2024) 
+Robots installés 2024 Allemagne : 36,4 pour 10 000 emplois manufacturiers (7415 milliers d'emplois) 
+Robots installés 2024 Italie : 22,2 pour 10 000 emplois manufacturiers (3964 milliers d'emplois) 
+Robots installés 2024 Espagne : 23,3 pour 10 000 emplois manufacturiers (2183 milliers d'emplois) 
+Robots installés 2024 France : moins de 18,2 pour 10 000 emplois manufacturiers (2800 milliers d'emplois) 
+PGF États-Unis : 1890-1913 +0.98 % | 1913-1950 +2.21 % | 1950-1973 +2.07 % | 1973-1995 +0.95 % | 1995-2005 +1.89 % | 2005-2019 +0.80 % | 2019-2024 +1.32 % 
+PGF Zone euro : 1890-1913 +1.27 % | 1913-1950 +1.26 % | 1950-1973 +4.01 % | 1973-1995 +1.64 % | 1995-2005 +0.88 % | 2005-2019 +0.44 % | 2019-2024 +0.00 % 
+PGF Royaume-Uni : 1890-1913 +0.57 % | 1913-1950 +0.93 % | 1950-1973 +2.08 % | 1973-1995 +1.14 % | 1995-2005 +1.45 % | 2005-2019 -0.04 % | 2019-2024 -0.14 % 
+PGF Japon : 1890-1913 +0.30 % | 1913-1950 +0.26 % | 1950-1973 +4.71 % | 1973-1995 +1.56 % | 1995-2005 +0.98 % | 2005-2019 +0.59 % | 2019-2024 +0.37 % 
+PGF France : 1890-1913 +1.46 % | 1913-1950 +1.54 % | 1950-1973 +4.32 % | 1973-1995 +1.77 % | 1995-2005 +1.26 % | 2005-2019 +0.31 % | 2019-2024 -0.58 % 
